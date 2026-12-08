@@ -3,15 +3,15 @@
 Plugin Name: JPKCom Disable XML-RPC
 Plugin URI: https://github.com/JPKCom/jpkcom-disable-xmlrpc
 Description: Globally disable XML-RPC.
-Version: 1.0.12
+Version: 1.0.13
 Author: Jean Pierre Kolb <jpk@jpkc.com>
 Author URI: https://www.jpkc.com
 Contributors: JPKCom
 Tags: Security, XML, RPC, API, Plugin
 Requires at least: 6.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 1.0.12
+Stable tag: 1.0.13
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Update URI: https://github.com/JPKCom/jpkcom-disable-xmlrpc
@@ -30,7 +30,7 @@ if ( ! defined( constant_name: 'WPINC' ) ) {
  * @since 1.0.2
  */
 if ( ! defined( 'JPKCOM_DISABLE_XMLRPC_VERSION' ) ) {
-    define( 'JPKCOM_DISABLE_XMLRPC_VERSION', '1.0.12' );
+    define( 'JPKCOM_DISABLE_XMLRPC_VERSION', '1.0.13' );
 }
 
 
